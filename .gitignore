@@ -1,0 +1,5 @@
+.env
+node_modules
+serviceFirebase.json
+logs/*.log
+cool-ruler-upload.json
